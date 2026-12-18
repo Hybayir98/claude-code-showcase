@@ -1,0 +1,15 @@
+{
+  "level": 3,
+  "use": "personal",
+  "core": "today's date highlighted in a grid of all days of this month, with weekday and weekend columns told apart",
+  "asked": "",
+  "theme": false,
+  "build": "holidays",
+  "things": ["wall calendar", "tear-off desk pad", "circled date", "date stamp", "weekend column band", "sticky dot"],
+  "ideas": [
+    {"name": "Tear-off pad", "body": "big red-topped pad with today's number beside the month grid", "holds": "pad holds today's number and weekday; grid holds all days", "detail": "no events, no week numbers", "own": false, "ground": "#FFFFFF #E5484D #1C1C1E #8E8E93, dark #1C1C1E", "type": "default", "rows": "7 columns of day numbers", "fit": 4, "calm": false},
+    {"name": "Circled date", "body": "month grid, today in a filled coral circle, weekend columns on a soft band", "holds": "circle is today; band is Sat/Sun", "detail": "no pad, no extra text", "own": false, "ground": "#FFFFFF #FF6B5A #F2EEE9, dark #161618", "type": "rounded", "rows": "7 columns of day numbers", "fit": 5, "calm": false},
+    {"name": "Weekend tiles", "body": "each day a square tile, weekday tiles pale blue, weekend tiles deeper, today solid indigo", "holds": "tile color is day type, solid tile is today", "detail": "no header band", "own": false, "ground": "#EEF2FF #C7D2FE #4F46E5, dark #111427", "type": "default", "rows": "7 columns of tiles", "fit": 4, "calm": false},
+    {"name": "Plain card", "body": "white card, ink weekdays, gray-red weekend numbers, accent circle on today", "holds": "circle is today; color of number is day type", "detail": "no band, no pad", "own": false, "ground": "#FFFFFF #1C1C1E #8E8E93 #E5484D, dark #000000", "type": "default", "rows": "7 columns of day numbers", "fit": 4, "calm": true}
+  ]
+}
